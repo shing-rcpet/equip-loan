@@ -79,10 +79,10 @@ if ($SkipE2E) { Add-Skipped 'E2E 測試' '-SkipE2E' }
 elseif (-not (Test-Path (Join-Path $root 'tests/E2ETests/package.json'))) { Add-Skipped 'E2E 測試' '尚未建立' }
 else {
     Invoke-Step 'E2E 測試' 'tests/E2ETests' {
-        # 步驟 13 設定開發用 JWT 後，E2E 以管理者身分呼叫 API；此 Token 只在 Development 環境有效
+        # 步驟 13 設定開發用 JWT 後，E2E 以 staff 角色呼叫 API；此 Token 只在 Development 環境有效
         $web = Join-Path $root 'src/Backend/EquipLoan.Web'
         if (Select-String -Path "$web/appsettings.Development.json" -Pattern 'dotnet-user-jwts' -Quiet) {
-            $env:E2E_TOKEN = dotnet user-jwts create --project $web --name e2e --role admin --valid-for 1h --output token
+            $env:E2E_TOKEN = dotnet user-jwts create --project $web --name e2e --role staff --valid-for 1h --output token
             if ($LASTEXITCODE -ne 0) { throw '無法產生 E2E Token' }
         }
         npx playwright test
