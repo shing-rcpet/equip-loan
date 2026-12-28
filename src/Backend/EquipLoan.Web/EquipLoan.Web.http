@@ -1,0 +1,6 @@
+@EquipLoan.Web_HostAddress = http://localhost:5215
+
+GET {{EquipLoan.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

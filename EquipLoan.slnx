@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/EquipLoan.Application/EquipLoan.Application.csproj" />
+    <Project Path="src/Backend/EquipLoan.Core/EquipLoan.Core.csproj" />
+    <Project Path="src/Backend/EquipLoan.Infrastructure/EquipLoan.Infrastructure.csproj" />
+    <Project Path="src/Backend/EquipLoan.Web/EquipLoan.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IntegrationTests/IntegrationTests.csproj" />
+    <Project Path="tests/UnitTests/UnitTests.csproj" />
+  </Folder>
+</Solution>

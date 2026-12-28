@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet test *)",
+      "Bash(npm run *)",
+      "Bash(pwsh scripts/verify.ps1 *)",
+      "Bash(pwsh scripts/setup.ps1)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "PowerShell(dotnet build *)",
+      "PowerShell(dotnet test *)",
+      "PowerShell(npm run *)",
+      "PowerShell(pwsh scripts/verify.ps1 *)",
+      "PowerShell(pwsh scripts/setup.ps1)",
+      "PowerShell(git status *)",
+      "PowerShell(git diff *)",
+      "PowerShell(git log *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(gh pr create *)",
+      "PowerShell(git push *)",
+      "PowerShell(gh pr create *)"
+    ],
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/appsettings.Production.json)",
+      "Bash(git push --force *)",
+      "Bash(gh pr merge *)",
+      "PowerShell(git push --force *)",
+      "PowerShell(gh pr merge *)"
+    ]
+  }
+}
